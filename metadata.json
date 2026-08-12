@@ -1,0 +1,6 @@
+{
+  "name": "Cometo Transportes",
+  "description": "Cometo Transportes ERP v1.0.0 - Sistema Integrado de Gestão Logística, frotas, viagens, manutenção preventiva, financeiro, estoque, governança de acessos e aprovação colegiada.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
